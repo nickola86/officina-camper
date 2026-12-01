@@ -242,6 +242,36 @@
       .hero-ctas .btn { flex: 1; min-width: 180px; }
     }
 
+    /* ── Hero: box novità ──────────────────────────────────── */
+    .hero-new {
+      display: flex;
+      align-items: center;
+      gap: .9rem;
+      margin-top: 1.25rem;
+      padding: .85rem 1.1rem;
+      border: 1.5px solid var(--c-amber);
+      border-radius: 14px;
+      background: rgba(217,119,6,.12);
+      text-decoration: none;
+      transition: background .15s, transform .15s;
+    }
+    .hero-new:hover { background: rgba(217,119,6,.22); }
+    .hero-new:active { transform: scale(.99); }
+    .hero-new-badge {
+      flex-shrink: 0;
+      background: var(--c-amber);
+      color: #fff;
+      font-size: .7rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: .3rem .6rem;
+      border-radius: 999px;
+    }
+    .hero-new-title { display: block; color: var(--c-cream); font-weight: 800; font-size: .95rem; line-height: 1.35; }
+    .hero-new-sub { display: block; color: var(--c-forest-lt); font-size: .82rem; line-height: 1.5; }
+    .hero-new-arrow { margin-left: auto; color: var(--c-amber); font-size: 1.2rem; font-weight: 800; }
+
     /* ── Location strip ────────────────────────────────────── */
     .loc-strip-inner {
       max-width: 1100px;
@@ -602,6 +632,7 @@
       <nav class="hidden md:flex items-center gap-8" aria-label="Navigazione principale">
         <a href="#chi-siamo" class="nav-link">Chi siamo</a>
         <a href="#servizi"   class="nav-link">Servizi</a>
+        <a href="#prodotti"  class="nav-link" data-cta="nav_prodotti">Prodotti</a>
         <a href="#contatti"  class="nav-link">Dove siamo</a>
         <a href="#faq"       class="nav-link">FAQ</a>
       </nav>
@@ -709,6 +740,14 @@
             📞 Chiamaci: 351 353 1335
           </a>
         </div>
+        <a href="#prodotti" data-cta="novita_hero_prodotti" class="hero-new">
+          <span class="hero-new-badge">Novità</span>
+          <span>
+            <span class="hero-new-title">Box Energia &amp; Acqua Off-Grid</span>
+            <span class="hero-new-sub">Corrente e acqua per capannoni e ricoveri attrezzi</span>
+          </span>
+          <span class="hero-new-arrow" aria-hidden="true">↓</span>
+        </a>
       </div>
 
       <!-- Illustrazione van (solo desktop) -->

@@ -243,6 +243,36 @@
       .hero-ctas .btn { flex: 1 1 280px; }
     }
 
+    /* ── Hero: box novità ──────────────────────────────────── */
+    .hero-new {
+      display: flex;
+      align-items: center;
+      gap: .9rem;
+      margin-top: 1.25rem;
+      padding: .85rem 1.1rem;
+      border: 1.5px solid var(--c-amber);
+      border-radius: 14px;
+      background: rgba(217,119,6,.12);
+      text-decoration: none;
+      transition: background .15s, transform .15s;
+    }
+    .hero-new:hover { background: rgba(217,119,6,.22); }
+    .hero-new:active { transform: scale(.99); }
+    .hero-new-badge {
+      flex-shrink: 0;
+      background: var(--c-amber);
+      color: #fff;
+      font-size: .7rem;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      padding: .3rem .6rem;
+      border-radius: 999px;
+    }
+    .hero-new-title { display: block; color: var(--c-cream); font-weight: 800; font-size: .95rem; line-height: 1.35; }
+    .hero-new-sub { display: block; color: var(--c-forest-lt); font-size: .82rem; line-height: 1.5; }
+    .hero-new-arrow { margin-left: auto; color: var(--c-amber); font-size: 1.2rem; font-weight: 800; }
+
     /* ── Location strip ────────────────────────────────────── */
     .loc-strip-inner {
       max-width: 1100px;
@@ -603,6 +633,7 @@
       <nav class="hidden md:flex items-center gap-8" aria-label="Hauptnavigation">
         <a href="#chi-siamo" class="nav-link">Über uns</a>
         <a href="#servizi"   class="nav-link">Leistungen</a>
+        <a href="#produkte"  class="nav-link" data-cta="nav_prodotti">Produkte</a>
         <a href="#contatti"  class="nav-link">Standort</a>
         <a href="#faq"       class="nav-link">FAQ</a>
       </nav>
@@ -710,6 +741,14 @@
             📞 Rufen Sie uns an: +39 351 353 1335
           </a>
         </div>
+        <a href="#produkte" data-cta="novita_hero_prodotti" class="hero-new">
+          <span class="hero-new-badge">Neu</span>
+          <span>
+            <span class="hero-new-title">Off-Grid Strom- &amp; Wasserbox</span>
+            <span class="hero-new-sub">Strom und Wasser für Schuppen und Geräteunterstände</span>
+          </span>
+          <span class="hero-new-arrow" aria-hidden="true">↓</span>
+        </a>
       </div>
 
       <!-- Illustrazione van (solo desktop) -->
