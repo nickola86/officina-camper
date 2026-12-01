@@ -313,6 +313,21 @@
       .srv-card-featured .featured-cta { border-left: 1px solid rgba(255,255,255,.15); padding-left: 2rem; }
     }
 
+    /* ── Prodotto (box impianto) ───────────────────────────── */
+    .prod-card {
+      background: #fff;
+      border: 1.5px solid var(--c-border);
+      border-left: 5px solid var(--c-amber);
+      border-radius: 14px;
+      padding: 1.5rem 1.3rem;
+    }
+    .prod-cols { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin: 1.25rem 0 1.5rem; }
+    @media (min-width: 640px) { .prod-cols { grid-template-columns: 1fr 1fr; gap: 2rem; } }
+    .prod-cols h4 { margin: 0 0 .6rem; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--c-amber); }
+    .prod-cols ul { margin: 0; padding-left: 1.1rem; font-size: .9rem; line-height: 1.85; color: var(--c-text); }
+    .btn-mail { background: var(--c-forest); color: var(--c-cream); font-size: 1rem; font-weight: 800; max-width: 280px; }
+    .btn-mail:hover { background: var(--c-forest-dk); }
+
     /* ── Contatti grid ─────────────────────────────────────── */
     .contact-grid {
       display: flex;
@@ -851,6 +866,47 @@
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- ═════════════════════════════════ PRODOTTI ═══════════ -->
+  <section id="products" class="section" aria-label="Products">
+    <div class="inner">
+      <div style="margin-bottom:2rem">
+        <span class="eyebrow">New · on request</span>
+        <h2 class="section-title text-forest">Products</h2>
+      </div>
+      <div class="prod-card fade-up">
+        <h3 style="font-size:1.1rem;font-weight:800;color:var(--c-forest);margin:0 0 .6rem">🔋 Off-Grid Power &amp; Water Box</h3>
+        <p style="margin:0;color:var(--c-muted);font-size:.9rem;line-height:1.85;max-width:640px">One ready-made box that brings electricity and water where there is no grid: sheds, tool shelters, canopies, and also campers and vans. It connects to solar panels and a storage tank (for example fed by rainwater collected from a roof and gutter), with no need to assemble the system piece by piece. We're testing it with the first interested customers: built on request, no list price.</p>
+        <div class="prod-cols">
+          <div>
+            <h4>What's inside</h4>
+            <ul>
+            <li>Battery</li>
+            <li>Solar panel</li>
+            <li>Electrical panel with inverter</li>
+            <li>Water pump</li>
+            <li>Expansion tank</li>
+            <li>130-micron water filter, before the pump</li>
+            </ul>
+          </div>
+          <div>
+            <h4>External connections</h4>
+            <ul>
+            <li>Solar panel input: MC4 connectors</li>
+            <li>230 V single-phase output: industrial plug</li>
+            <li>Water input from filtered tank: 1/2" male fitting</li>
+            <li>Water output: 1/2" male fitting</li>
+            </ul>
+          </div>
+        </div>
+        <a href="mailto:iglesiascamperservice@gmail.com?subject=Interest%20in%20the%20Off-Grid%20Power%20%26%20Water%20Box&body=Hello%2C%20I%27m%20interested%20in%20the%20Off-Grid%20Power%20%26%20Water%20Box.%0A%0AWhere%20would%20you%20use%20it%20%28shed%2C%20tool%20shelter%2C%20camper%2C%20other%29%3A%0AWhat%20needs%20power%20or%20water%20%28230V%20loads%2C%20water%20source%29%3A%0ASolar%20panels%20already%20in%20place%20or%20to%20be%20planned%3A%0AName%20and%20phone%20%28optional%29%3A%0A"
+           data-cta="email_box_impianto" class="btn btn-mail">Request information →</a>
+        <p style="margin:.75rem 0 0;font-size:.8rem;color:var(--c-muted)">We reply by email.</p>
       </div>
     </div>
   </section>

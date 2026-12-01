@@ -313,6 +313,21 @@
       .srv-card-featured .featured-cta { border-left: 1px solid rgba(255,255,255,.15); padding-left: 2rem; }
     }
 
+    /* ── Prodotto (box impianto) ───────────────────────────── */
+    .prod-card {
+      background: #fff;
+      border: 1.5px solid var(--c-border);
+      border-left: 5px solid var(--c-amber);
+      border-radius: 14px;
+      padding: 1.5rem 1.3rem;
+    }
+    .prod-cols { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin: 1.25rem 0 1.5rem; }
+    @media (min-width: 640px) { .prod-cols { grid-template-columns: 1fr 1fr; gap: 2rem; } }
+    .prod-cols h4 { margin: 0 0 .6rem; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--c-amber); }
+    .prod-cols ul { margin: 0; padding-left: 1.1rem; font-size: .9rem; line-height: 1.85; color: var(--c-text); }
+    .btn-mail { background: var(--c-forest); color: var(--c-cream); font-size: 1rem; font-weight: 800; max-width: 280px; }
+    .btn-mail:hover { background: var(--c-forest-dk); }
+
     /* ── Contatti grid ─────────────────────────────────────── */
     .contact-grid {
       display: flex;
@@ -851,6 +866,47 @@
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- ═════════════════════════════════ PRODOTTI ═══════════ -->
+  <section id="prodotti" class="section" aria-label="Prodotti">
+    <div class="inner">
+      <div style="margin-bottom:2rem">
+        <span class="eyebrow">Novità · su richiesta</span>
+        <h2 class="section-title text-forest">Prodotti</h2>
+      </div>
+      <div class="prod-card fade-up">
+        <h3 style="font-size:1.1rem;font-weight:800;color:var(--c-forest);margin:0 0 .6rem">🔋 Box Energia &amp; Acqua Off-Grid</h3>
+        <p style="margin:0;color:var(--c-muted);font-size:.9rem;line-height:1.85;max-width:640px">Un unico box già pronto che porta corrente e acqua dove non arriva la rete: capannoni, ricoveri attrezzi, tettoie, ma anche camper e van. Si collega ai pannelli solari e a un serbatoio di accumulo (ad esempio alimentato dal recupero di grondaia e tettoia), senza impianti da assemblare pezzo per pezzo. Lo stiamo valutando con i primi interessati: realizzato su richiesta, senza prezzo in listino.</p>
+        <div class="prod-cols">
+          <div>
+            <h4>Cosa contiene</h4>
+            <ul>
+            <li>Batteria</li>
+            <li>Pannello solare</li>
+            <li>Quadro elettrico con inverter</li>
+            <li>Pompa dell'acqua</li>
+            <li>Vaso di espansione</li>
+            <li>Filtro acqua da 130 micron, prima della pompa</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Connessioni esterne</h4>
+            <ul>
+            <li>Ingresso pannelli fotovoltaici: connettori MC4</li>
+            <li>Uscita 220 V monofase: spina industriale</li>
+            <li>Ingresso acqua da serbatoio filtrato: attacco 1/2" maschio</li>
+            <li>Uscita acqua: attacco 1/2" maschio</li>
+            </ul>
+          </div>
+        </div>
+        <a href="mailto:iglesiascamperservice@gmail.com?subject=Interesse%20per%20il%20Box%20Energia%20%26%20Acqua%20Off-Grid&body=Ciao%2C%20sono%20interessato%20al%20Box%20Energia%20%26%20Acqua%20Off-Grid.%0A%0ADove%20lo%20useresti%20%28capannone%2C%20ricovero%20attrezzi%2C%20camper%2C%20altro%29%3A%0ACosa%20devi%20alimentare%20%28utenze%20220V%2C%20acqua%20da%20dove%29%3A%0APannelli%20solari%20gi%C3%A0%20presenti%20o%20da%20prevedere%3A%0ANome%20e%20telefono%20%28facoltativo%29%3A%0A"
+           data-cta="email_box_impianto" class="btn btn-mail">Richiedi informazioni →</a>
+        <p style="margin:.75rem 0 0;font-size:.8rem;color:var(--c-muted)">Ti rispondiamo via email.</p>
       </div>
     </div>
   </section>

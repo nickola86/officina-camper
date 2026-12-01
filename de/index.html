@@ -314,6 +314,21 @@
       .srv-card-featured .featured-cta { border-left: 1px solid rgba(255,255,255,.15); padding-left: 2rem; }
     }
 
+    /* ── Prodotto (box impianto) ───────────────────────────── */
+    .prod-card {
+      background: #fff;
+      border: 1.5px solid var(--c-border);
+      border-left: 5px solid var(--c-amber);
+      border-radius: 14px;
+      padding: 1.5rem 1.3rem;
+    }
+    .prod-cols { display: grid; grid-template-columns: 1fr; gap: 1.5rem; margin: 1.25rem 0 1.5rem; }
+    @media (min-width: 640px) { .prod-cols { grid-template-columns: 1fr 1fr; gap: 2rem; } }
+    .prod-cols h4 { margin: 0 0 .6rem; font-size: .8rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--c-amber); }
+    .prod-cols ul { margin: 0; padding-left: 1.1rem; font-size: .9rem; line-height: 1.85; color: var(--c-text); }
+    .btn-mail { background: var(--c-forest); color: var(--c-cream); font-size: 1rem; font-weight: 800; max-width: 280px; }
+    .btn-mail:hover { background: var(--c-forest-dk); }
+
     /* ── Contatti grid ─────────────────────────────────────── */
     .contact-grid {
       display: flex;
@@ -852,6 +867,47 @@
           </div>
         </div>
 
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"></div>
+
+  <!-- ═════════════════════════════════ PRODOTTI ═══════════ -->
+  <section id="produkte" class="section" aria-label="Produkte">
+    <div class="inner">
+      <div style="margin-bottom:2rem">
+        <span class="eyebrow">Neu · auf Anfrage</span>
+        <h2 class="section-title text-forest">Produkte</h2>
+      </div>
+      <div class="prod-card fade-up">
+        <h3 style="font-size:1.1rem;font-weight:800;color:var(--c-forest);margin:0 0 .6rem">🔋 Off-Grid Strom- &amp; Wasserbox</h3>
+        <p style="margin:0;color:var(--c-muted);font-size:.9rem;line-height:1.85;max-width:640px">Eine fertige Box, die Strom und Wasser dorthin bringt, wo es kein Netz gibt: Schuppen, Geräteunterstände, Carports, aber auch Camper und Vans. Sie wird an Solarpanels und einen Speichertank angeschlossen (z. B. gespeist durch Regenwasser von Dach und Dachrinne) – ohne dass die Anlage Stück für Stück zusammengebaut werden muss. Wir testen sie mit den ersten Interessenten: auf Anfrage gefertigt, ohne Listenpreis.</p>
+        <div class="prod-cols">
+          <div>
+            <h4>Was drin ist</h4>
+            <ul>
+            <li>Batterie</li>
+            <li>Solarpanel</li>
+            <li>Schaltschrank mit Wechselrichter</li>
+            <li>Wasserpumpe</li>
+            <li>Ausdehnungsgefäß</li>
+            <li>130-Mikron-Wasserfilter vor der Pumpe</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Externe Anschlüsse</h4>
+            <ul>
+            <li>Eingang Solarpanels: MC4-Stecker</li>
+            <li>Ausgang 230 V einphasig: Industriestecker</li>
+            <li>Wassereingang aus gefiltertem Tank: 1/2"-Außengewinde</li>
+            <li>Wasserausgang: 1/2"-Außengewinde</li>
+            </ul>
+          </div>
+        </div>
+        <a href="mailto:iglesiascamperservice@gmail.com?subject=Interesse%20an%20der%20Off-Grid%20Strom-%20%26%20Wasserbox&body=Hallo%2C%20ich%20interessiere%20mich%20f%C3%BCr%20die%20Off-Grid%20Strom-%20%26%20Wasserbox.%0A%0AWo%20w%C3%BCrdest%20du%20sie%20einsetzen%20%28Schuppen%2C%20Ger%C3%A4teunterstand%2C%20Camper%2C%20sonstiges%29%3A%0AWas%20soll%20Strom%20oder%20Wasser%20bekommen%20%28230V-Verbraucher%2C%20Wasserquelle%29%3A%0ASolarpanels%20vorhanden%20oder%20geplant%3A%0AName%20und%20Telefon%20%28optional%29%3A%0A"
+           data-cta="email_box_impianto" class="btn btn-mail">Informationen anfragen →</a>
+        <p style="margin:.75rem 0 0;font-size:.8rem;color:var(--c-muted)">Wir antworten per E-Mail.</p>
       </div>
     </div>
   </section>
